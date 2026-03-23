@@ -1,17 +1,36 @@
-# app_imc_flutter
+# Calculadora de IMC
 
-A new Flutter project.
+Aplicación Flutter que calcula el Índice de Masa Corporal (IMC) a partir del peso y la altura del usuario.
 
-## Getting Started
+## Requisitos
 
-This project is a starting point for a Flutter application.
+- [Flutter SDK](https://docs.flutter.dev/get-started/install/windows/android) (versión 3.24 o superior)
+- [Android Studio](https://developer.android.com/studio) con un emulador configurado
+- Android SDK instalado
 
-A few resources to get you started if this is your first Flutter project:
+## Cómo correr el proyecto
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+1. Clona el repositorio:
+   ```bash
+   git clone <url-del-repositorio>
+   cd app_imc_flutter
+   ```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+2. Instala las dependencias:
+   ```bash
+   flutter pub get
+   ```
+
+3. Inicia un emulador Android desde Android Studio (Device Manager).
+
+4. Corre la app:
+   ```bash
+   flutter run
+   ```
+
+## Funcionalidades
+
+- Ingreso de peso (kg) y altura (m)
+- Cálculo del IMC
+- Clasificación: Bajo peso, Peso normal, Sobrepeso, Obesidad
+- Validación de campos
